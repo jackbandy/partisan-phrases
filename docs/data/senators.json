@@ -2758,7 +2758,7 @@
     "state": "OK",
     "headshot_url": "https://unitedstates.github.io/images/congress/225x275/H001082.jpg",
     "congress_headshot_url": "https://www.congress.gov/img/member/h001082.jpg",
-    "fallback_headshot_url": "https://clerk.house.gov/images/members/H001082.jpg",
+    "fallback_headshot_url": "https://www.senate.gov/senators/photos/H001082.jpg",
     "alt_names": []
   },
   {
@@ -5685,16 +5685,6 @@
     ]
   },
   {
-    "full_name": "Alan Armstrong",
-    "bioguide_id": "A000383",
-    "party": "Republican",
-    "state": "OK",
-    "headshot_url": "https://unitedstates.github.io/images/congress/225x275/A000383.jpg",
-    "congress_headshot_url": "https://www.congress.gov/img/member/a000383.jpg",
-    "fallback_headshot_url": "https://www.senate.gov/senators/photos/A000383.jpg",
-    "alt_names": []
-  },
-  {
     "full_name": "Clay Fuller",
     "bioguide_id": "F000485",
     "party": "Republican",
@@ -5746,6 +5736,26 @@
     "headshot_url": "https://unitedstates.github.io/images/congress/225x275/B001328.jpg",
     "congress_headshot_url": "https://www.congress.gov/img/member/b001328.jpg",
     "fallback_headshot_url": "https://clerk.house.gov/images/members/B001328.jpg",
+    "alt_names": []
+  },
+  {
+    "full_name": "Aisha Wahab",
+    "bioguide_id": "W000832",
+    "party": "Democrat",
+    "state": "CA",
+    "headshot_url": "https://unitedstates.github.io/images/congress/225x275/W000832.jpg",
+    "congress_headshot_url": "https://www.congress.gov/img/member/w000832.jpg",
+    "fallback_headshot_url": "https://clerk.house.gov/images/members/W000832.jpg",
+    "alt_names": []
+  },
+  {
+    "full_name": "Mark Tedford",
+    "bioguide_id": "T000493",
+    "party": "Republican",
+    "state": "OK",
+    "headshot_url": "https://unitedstates.github.io/images/congress/225x275/T000493.jpg",
+    "congress_headshot_url": "https://www.congress.gov/img/member/t000493.jpg",
+    "fallback_headshot_url": "https://clerk.house.gov/images/members/T000493.jpg",
     "alt_names": []
   }
 ]
