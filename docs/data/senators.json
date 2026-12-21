@@ -2454,7 +2454,8 @@
     "congress_headshot_url": "https://www.congress.gov/img/member/r000609.jpg",
     "fallback_headshot_url": "https://clerk.house.gov/images/members/R000609.jpg",
     "alt_names": [
-      "John Rutherford"
+      "John Rutherford",
+      "Jon Husted"
     ]
   },
   {
@@ -5597,16 +5598,6 @@
     ]
   },
   {
-    "full_name": "Jon Husted",
-    "bioguide_id": "H001104",
-    "party": "Republican",
-    "state": "OH",
-    "headshot_url": "https://unitedstates.github.io/images/congress/225x275/H001104.jpg",
-    "congress_headshot_url": "https://www.congress.gov/img/member/h001104.jpg",
-    "fallback_headshot_url": "https://www.senate.gov/senators/photos/H001104.jpg",
-    "alt_names": []
-  },
-  {
     "full_name": "Ashley Moody",
     "bioguide_id": "M001244",
     "party": "Republican",
@@ -5756,6 +5747,16 @@
     "headshot_url": "https://unitedstates.github.io/images/congress/225x275/T000493.jpg",
     "congress_headshot_url": "https://www.congress.gov/img/member/t000493.jpg",
     "fallback_headshot_url": "https://clerk.house.gov/images/members/T000493.jpg",
+    "alt_names": []
+  },
+  {
+    "full_name": "Sherrod Brown",
+    "bioguide_id": "B000944",
+    "party": "Democrat",
+    "state": "OH",
+    "headshot_url": "https://unitedstates.github.io/images/congress/225x275/B000944.jpg",
+    "congress_headshot_url": "https://www.congress.gov/img/member/b000944.jpg",
+    "fallback_headshot_url": "https://www.senate.gov/senators/photos/B000944.jpg",
     "alt_names": []
   }
 ]
