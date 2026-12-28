@@ -2691,16 +2691,6 @@
     ]
   },
   {
-    "full_name": "Jimmy Gomez",
-    "bioguide_id": "G000585",
-    "party": "Democrat",
-    "state": "CA",
-    "headshot_url": "https://unitedstates.github.io/images/congress/225x275/G000585.jpg",
-    "congress_headshot_url": "https://www.congress.gov/img/member/g000585.jpg",
-    "fallback_headshot_url": "https://clerk.house.gov/images/members/G000585.jpg",
-    "alt_names": []
-  },
-  {
     "full_name": "John R. Curtis",
     "bioguide_id": "C001114",
     "party": "Republican",
@@ -2928,7 +2918,9 @@
     "headshot_url": "https://unitedstates.github.io/images/congress/225x275/U000040.jpg",
     "congress_headshot_url": "https://www.congress.gov/img/member/u000040.jpg",
     "fallback_headshot_url": "https://clerk.house.gov/images/members/U000040.jpg",
-    "alt_names": []
+    "alt_names": [
+      "Lauren Boebert"
+    ]
   },
   {
     "full_name": "James R. Baird",
@@ -3484,16 +3476,6 @@
     "headshot_url": "https://unitedstates.github.io/images/congress/225x275/J000305.jpg",
     "congress_headshot_url": "https://www.congress.gov/img/member/j000305.jpg",
     "fallback_headshot_url": "https://clerk.house.gov/images/members/J000305.jpg",
-    "alt_names": []
-  },
-  {
-    "full_name": "Lauren Boebert",
-    "bioguide_id": "B000825",
-    "party": "Republican",
-    "state": "CO",
-    "headshot_url": "https://unitedstates.github.io/images/congress/225x275/B000825.jpg",
-    "congress_headshot_url": "https://www.congress.gov/img/member/b000825.jpg",
-    "fallback_headshot_url": "https://clerk.house.gov/images/members/B000825.jpg",
     "alt_names": []
   },
   {
